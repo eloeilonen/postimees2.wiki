@@ -10,3 +10,6 @@ Projekti meeskond:
 * Elo Eilonen 
 * Karl Puusaar 
 * Brandon Pähn
+
+Töö käib etappides.
+

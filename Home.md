@@ -11,5 +11,3 @@ Projekti meeskond:
 * Karl Puusaar 
 * Brandon Pähn
 
-Töö käib etappides.
-

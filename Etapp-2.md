@@ -2,3 +2,7 @@
 Teise etapi raames seati üles testkeskkond ja koosti projektiplaan.
 
 ## Testkeskkond
+Testkeskond sai paigutatud Veebimajutuse serveriruumi eraisiku domeeni tech-thing.org alamdomeeniks. Veebimajutus võimaldab php ja mySQL-i kasutamist.
+* http://postimees2-test.tech-thing.org/
+* failid http://tech-thing.org/postimees2/
+* git pull http://tech-thing.org/postimees2/pull/ (parooliga kaitstud)

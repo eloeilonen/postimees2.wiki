@@ -1,5 +1,5 @@
 # Etapp 2
-Teise etapi raames seati üles testkeskkond ja koosti projektiplaan.
+Teise etapi raames seati üles testkeskkond ja koostati projektiplaan.
 
 ## Testkeskkond
 Testkeskond sai paigutatud Veebimajutuse serveriruumi eraisiku domeeni tech-thing.org alamdomeeniks. Veebimajutus võimaldab php ja mySQL-i kasutamist.

@@ -6,3 +6,5 @@ Testkeskond sai paigutatud Veebimajutuse serveriruumi eraisiku domeeni tech-thin
 * http://postimees2-test.tech-thing.org/
 * failid http://tech-thing.org/postimees2/
 * git pull http://tech-thing.org/postimees2/pull/ (parooliga kaitstud)
+
+## [Projektiplaan](https://github.com/eloeilonen/postimees2/wiki/Projektiplaan#projektiplaan)

@@ -15,9 +15,11 @@ Brandon - kasutajaliides
 
 ## Tööülesanded
 ### Etapp 2
-Testkeskkonnas ülesseadmine - 2p
-Projektiplaani koostamine - 2p
-HTML ja CSS kehtivus - 2p
+* Testkeskkonnas ülesseadmine - 2p
+* Projektiplaani koostamine - 2p
+* HTML ja CSS kehtivus - 2p
+
+Kõik tööülesanded: [Milestone Etapp 2](https://github.com/eloeilonen/postimees2/milestones/Etapp%202)
 
 ### Etapp 3
 ### Etapp 4

@@ -33,8 +33,8 @@ Brandon Pähn - front-end
 Etapi Wiki: [Etapp 1 wiki](https://github.com/eloeilonen/postimees2/wiki/Etapp-1#etapp-1)
 
 ### Etapp 2
-* Testkeskkonnas ülesseadmine - 2p
-* Projektiplaani koostamine - 2p
+* Testkeskkonnas ülesseadmine - 1p
+* Projektiplaani koostamine - 1p
 * HTML ja CSS kehtivus - 2p
 
 Etapi tööülesanded: [Milestone Etapp 2](https://github.com/eloeilonen/postimees2/milestones/Etapp%202)

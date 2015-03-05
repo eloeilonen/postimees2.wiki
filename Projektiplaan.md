@@ -48,6 +48,7 @@ Etapi Wiki: [Etapp 2 wiki](https://github.com/eloeilonen/postimees2/wiki/Etapp-2
 * Autentimine - 1,2p
 * HTML ja CSS kehtivus - 2p
 * Kujundus, sisu ja loogika on eraldatud - 1p
+* Funktsionaalsusest realiseeritud 20% - 1p
 
 Etapi tööülesanded: [Milestone Etapp 3](https://github.com/eloeilonen/postimees2/milestones/Etapp%203)
 
@@ -62,6 +63,7 @@ Etapi Wiki: [Etapp 3 wiki](https://github.com/eloeilonen/postimees2/wiki/Etapp-3
 * Päringute arvu ja mahu piiramine - 1p
 * HTML ja CSS kehtivus - 2p
 * Kujundus, sisu ja loogika on eraldatud - 1p
+* Funktsionaalsusest realiseeritud 40% - 1p
 
 Etapi tööülesanded: [Milestone Etapp 4](https://github.com/eloeilonen/postimees2/milestones/Etapp%204)
 
@@ -71,6 +73,7 @@ Etapi Wiki: [Etapp 4 wiki](https://github.com/eloeilonen/postimees2/wiki/Etapp-3
 * Automaattestid - 1,2p
 * HTML ja CSS kehtivus - 2p
 * Kujundus, sisu ja loogika on eraldatud - 1p
+* Funktsionaalsusest realiseeritud 60% - 1p
 
 Etapi tööülesanded: [Milestone Etapp 5](https://github.com/eloeilonen/postimees2/milestones/Etapp%205)
 
@@ -80,6 +83,7 @@ Etapi Wiki: [Etapp 5 wiki](https://github.com/eloeilonen/postimees2/wiki/Etapp-3
 * Jõudlustestid - 1p
 * HTML ja CSS kehtivus - 2p
 * Kujundus, sisu ja loogika on eraldatud - 1p
+* Funktsionaalsusest realiseeritud 80% - 1p
 
 Etapi tööülesanded: [Milestone Etapp 6](https://github.com/eloeilonen/postimees2/milestones/Etapp%206)
 
@@ -94,6 +98,7 @@ Etapi Wiki: [Etapp 5 wiki](https://github.com/eloeilonen/postimees2/wiki/Etapp-3
 * Põhifunktsionaalsus töötab ka Javascriptita - 1p
 * HTML ja CSS kehtivus - 2p
 * Kujundus, sisu ja loogika on eraldatud - 1p
+* Funktsionaalsusest realiseeritud 100% - 1p
 
 Kõik tööülesanded: [Milestone Etapp 7](https://github.com/eloeilonen/postimees2/milestones/Etapp%207)
 

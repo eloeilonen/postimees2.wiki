@@ -8,4 +8,4 @@ Testkeskond sai paigutatud Veebimajutuse serveriruumi eraisiku domeeni tech-thin
 * git pull http://tech-thing.org/postimees2/pull/ (parooliga kaitstud)
 
 ## Projektiplaan
-[Projektiplaan](https://github.com/eloeilonen/postimees2/wiki/Projektiplaan#projektiplaan)
+Koostasime [projektiplaani](https://github.com/eloeilonen/postimees2/wiki/Projektiplaan#projektiplaan).

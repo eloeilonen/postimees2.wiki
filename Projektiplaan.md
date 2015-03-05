@@ -1,19 +1,29 @@
 # Projektiplaan
-## Meeskond ja meeskonnaliikmete vastutusala
-Elo Eilonen - projektijuht, funktsionaalne loogika
+##Projekti ülevaade
+### Eesmärk
+"Postimees 2" projekti eesmärgiks on luua lihtne ja intuitiivne uudisteportaal.
 
-Karl - andmebaas
+### Lahenduse nõuded
+[Link nõutele](https://courses.cs.ut.ee/2014/vl/Main/Projekt2).
 
-Brandon - kasutajaliides
+### Mõisted
+* Lahendus - loodav uudiseportaal "Postimees 2"
+* Lugeja - uudisteportaali tavaõigustega kasutaja, saab uudiseid lugeda, kommenteerida ja tellida uudiskirju
+* Kasutaja - uudisteportaali eriõigustega kasutaja, peale lugemise ja kommenteerimise saab ka uudiseid lisada ja muuta, kommentaare kustutada, eemaldada uudiskirjade tellijaid. Eriõigusega funktsinaalsute kasutamise õigus antakse kasutajale peale sisselogimist.
 
-## Tehnoloogiad
+### Meeskond ja meeskonnaliikmete vastutusala
+Elo Eilonen - projektijuht, back-end
+
+Karl Puusaar - andmebaas
+
+Brandon Pähn - front-end
+
+### Tehnoloogiad
 * PHP
 * MySQL
-* CSS
-* Java (serveri poolel)
 * XHTML
-
-## Mõisted
+* CSS
+* Javascript
 
 ## Tööülesanded
 ### Etapp 2
@@ -21,7 +31,7 @@ Brandon - kasutajaliides
 * Projektiplaani koostamine - 2p
 * HTML ja CSS kehtivus - 2p
 
-Kõik tööülesanded: [Milestone Etapp 2](https://github.com/eloeilonen/postimees2/milestones/Etapp%202)
+Kõik etapi tööülesanded: [Milestone Etapp 2](https://github.com/eloeilonen/postimees2/milestones/Etapp%202)
 
 Etapi Wiki: [Etapp 2 wiki](https://github.com/eloeilonen/postimees2/wiki/Etapp-2#etapp-2)
 

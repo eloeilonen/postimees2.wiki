@@ -10,4 +10,5 @@
 ## Lisafunktsionaalsus
 * Uudise muutmine
 
+## Muud tegevused
 Testimiseks loodud Facebooki kasutaja postimees2vl@gmail.com:test12345.

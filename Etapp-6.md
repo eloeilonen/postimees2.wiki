@@ -1,4 +1,5 @@
 # Etapp 6
+## Funktsionaalsused
 * Autentimine Facebookiga
   * Ülevalt ribalt on võimalik Facebooki kasutajaga sisse logida
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)

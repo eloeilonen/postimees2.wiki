@@ -6,5 +6,6 @@
   * Kui logitakse sisse näiteks uudise lehelt siis pärast sisselogimist viiakse kasutaja tagasi selle uudise juurde, kust ta sisse logis
 * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (4.1)
   * Toimetaja toimingute leht on avalik ainult sisselogitud kasutajale, kellel on luba seda lehte näha
+
 ## Lisafunktsionaalsus
 * Uudise muutmine

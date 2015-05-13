@@ -5,3 +5,4 @@
     * mine http://postimees2-test.tech-thing.org/
     * katkesta võrguühendus
     * uuenda lehte
+    * Tulemus: lugeda saab esilehete ja ka seal olevaid uudiseid ning nende kommentaare (Testida?)

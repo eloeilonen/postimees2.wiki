@@ -5,4 +5,8 @@
     * mine http://postimees2-test.tech-thing.org/
     * katkesta võrguühendus
     * uuenda lehte
-    * Tulemus: lugeda saab esilehete ja ka seal olevaid uudiseid ning nende kommentaare (Testida?)
+    * Tulemus: lugeda saab esilehete ja ka seal olevaid uudiseid ning nende kommentaare
+
+## Funktsionaalsused
+* Uudise kommenteerimine ja uudise kommentaaride kuvamine
+* Uudise asukoha kuvamine kaardil (kasutatud CodeIgniter Google Maps V3 API teeki)

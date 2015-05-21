@@ -31,8 +31,14 @@ Testide testimine:
 
 ### Jõudlustestid (5.2)
 Jõudlustestid loodi rakendusega JMeter.
-* Testi sisu: 20 kasutajat külastab kasvavalt 10 sekundi jooksul [Postimees2 esilehte](http://postimees2-test.tech-thing.org/). Alltoodud graafikud on testi jooksutamisest 200 korda järjest.
 
+Testi sisu: 20 kasutajat külastab kasvavalt 10 sekundi jooksul [Postimees2 esilehte](http://postimees2-test.tech-thing.org/). 
+Alltoodud graafikud on testi jooksutamisest 200 korda järjest.
+![Läbilaskevõime ja keskmine reaktsiooniaeg](https://raw.githubusercontent.com/eloeilonen/postimees2/master/Tests/j%C3%B5udlustestid/reports/Tulemused.png)
+![Reaktsiooniaeg](https://raw.githubusercontent.com/eloeilonen/postimees2/master/Tests/j%C3%B5udlustestid/reports/Tulemuste%20graafik.png)
+Mõõtetulemuste põhjal võid öelda:
+* arvestades veebilehe lihtsust on keskmine reaktsiooniaeg liiga kõrge;
+* veebilehe läbilaskevõime püsis testide vältel ühtlasena.
 
 ## Funktsionaalsused
 * Uudise kommenteerimine ja uudise kommentaaride kuvamine

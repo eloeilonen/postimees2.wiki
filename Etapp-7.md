@@ -29,6 +29,8 @@ Testide testimine:
 * käivita testid 
 * peale testida jooksmist genereeri raport ('File'->'Export test suite results...')
 
+### Jõudlustestid (5.2)
+
 ## Funktsionaalsused
 * Uudise kommenteerimine ja uudise kommentaaride kuvamine
 * Uudise asukoha kuvamine kaardil (uudise detailvaates, kasutatud CodeIgniter Google Maps V3 API teeki)

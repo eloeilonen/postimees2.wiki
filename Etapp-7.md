@@ -5,7 +5,29 @@
     * mine http://postimees2-test.tech-thing.org/
     * katkesta võrguühendus
     * uuenda lehte
-    * Tulemus: lugeda saab esilehete ja ka seal olevaid uudiseid ning nende kommentaare
+    * Tulemus: lugeda saab esilehete
+
+### Automaattestid (5.1)
+Teste saab käivitada Firefoxi lisaga Selenium IDE. Raportite genereerimiseks saab kasutada Firefoxi lisa [Test Results](https://addons.mozilla.org/EN-uS/firefox/addon/test-results-selenium-ide/).
+Testide sisu:
+* Test suite: postimees2_UI_tests
+  * testSecurity - kontrollib, et autoriseerimata ei saaks uudist lisada, redigeerida, kustutada ega ei pääseta ligi muudele toimetaja toimingutele
+  * testLogin - testib Facebookiga sisselogimist
+  * testAddingNews - testib uudise lisamist
+  * testModifyNews - testib uudise muutmist
+  * testDeleteNews - testib uudise kustutamist
+  * testCommentNews - testib uudise kommneerimist
+  * testDeleteSubscriber - testib uudiskirjade tellija kustutamist
+  * testLogout - testib välja logimist
+  * testNewsMap - testib, et uudise detailvaatest oleks kaart
+
+Testide testimine:
+* tõmba testide failid alla ([Testid](https://github.com/eloeilonen/postimees2/tree/master/Tests/automaattestid))
+* käivita Firefox (soovituslik on teste käivitada Private Browsing aknas, et välita võimalikku konflikti juba käimas oleva Facebooki sessiooniga)
+* käivita Selenium IDE
+* ava IDE-ga test suite postimees2_UI_tests
+* käivita testid 
+* peale testida jooksmist genereeri raport ('File'->'Export test suite results...')
 
 ## Funktsionaalsused
 * Uudise kommenteerimine ja uudise kommentaaride kuvamine

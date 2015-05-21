@@ -30,6 +30,9 @@ Testide testimine:
 * peale testida jooksmist genereeri raport ('File'->'Export test suite results...')
 
 ### Jõudlustestid (5.2)
+Jõudlustestid loodi rakendusega JMeter.
+* Testi sisu: 20 kasutajat külastab kasvavalt 10 sekundi jooksul [Postimees2 esilehte](http://postimees2-test.tech-thing.org/). Alltoodud graafikud on testi jooksutamisest 200 korda järjest.
+
 
 ## Funktsionaalsused
 * Uudise kommenteerimine ja uudise kommentaaride kuvamine

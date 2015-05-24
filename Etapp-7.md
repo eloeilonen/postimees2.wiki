@@ -45,3 +45,4 @@ Mõõtetulemuste põhjal võid öelda:
 * Uudise asukoha kuvamine kaardil (uudise detailvaates, kasutatud CodeIgniter Google Maps V3 API teeki)
 * Uudiskirjade tellimine ('Soovin saada Postimees2 uudiskirju.' checkbox kommenteerimise juures)
 * Editor saab näha ja kustutada uudiskirjade saajaid ([Toimetaja esilehel](http://postimees2.dev/postimees2/editor/index)).
+* vaadatuimate uudiste kuvamine

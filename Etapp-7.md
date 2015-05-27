@@ -46,3 +46,23 @@ Mõõtetulemuste põhjal võid öelda:
 * Uudiskirjade tellimine ('Soovin saada Postimees2 uudiskirju.' checkbox kommenteerimise juures)
 * Editor saab näha ja kustutada uudiskirjade saajaid ([Toimetaja esilehel](http://postimees2.dev/postimees2/editor/index)).
 * vaadatuimate uudiste kuvamine
+
+## Lõpus kontrollitav
+* Veebilehitsejate tugi 
+  * [Pildid erinevates browserites](http://puu.sh/i2joY/d5bf7e8ca3.7z) (28 MB)
+
+* Aknasuuruste tugi
+  * Veebilehe kujundus on dünaamiliselt kohanduv
+
+* Veebilehitseja edasi-tagasi nuppude tugi
+  * Tugi on olemas
+
+* POST, GET, PUT, HEAD jt. käskude korrektne kasutamine
+  * Codeigniter teeb seda automaatselt
+
+* URI-de korrektne kasutamine
+  * URI-d on loogiliste nimedega ning annab aimu, kus kasutaja asub
+
+* Põhifunktsionaalsus töötab ka Javascriptita - javascripti kasutatakse ainult Google mapsis ja kuupäeva valimisel
+  * Javascripti puudumisel peab kuupäeva valimise asemel manuaalselt kuupäeva kirjutama
+  * Javascripti puudumisel Google mapsi ei näita (ei mõjuta põhifunktsionaalsust)
